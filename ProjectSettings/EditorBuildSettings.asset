@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 0
+    path: Assets/Scenes/SampleScene.unity
+    guid: c850ee8c3b14cc8459e7e186857cf567
+  - enabled: 0
+    path: Assets/Scenes/PersistenceTestScene.unity
+    guid: 14045b92e697c6e43a1f0b49016d23f5
+  - enabled: 0
+    path: Assets/Scenes/MeshTerrainScenes/DesertLevelSample.unity
+    guid: 2527e5edd24b33b449cace72b2fa38d2
+  - enabled: 1
+    path: Assets/Scenes/MainMenu.unity
+    guid: b6320acf946c5484187622a425302f6c
+  - enabled: 1
+    path: Assets/Scenes/MeshTerrainScenes/SnowLevel.unity
+    guid: 2dd66ea6a946b6243aefbdcc90c72234
+  - enabled: 1
+    path: Assets/Scenes/MeshTerrainScenes/Scene2Desert.unity
+    guid: 2c68750a189de3f4b89e547fd0858579
+  - enabled: 1
+    path: Assets/Scenes/MeshTerrainScenes/Scene3Snowy.unity
+    guid: addaa66cd08d7bb4cbc8b285fe91d774
+  m_configObjects:
+    com.unity.adaptiveperformance.simulator.provider_settings: {fileID: 11400000,
+      guid: 6245048a3e403854fb2e2bf6ced9a975, type: 2}
